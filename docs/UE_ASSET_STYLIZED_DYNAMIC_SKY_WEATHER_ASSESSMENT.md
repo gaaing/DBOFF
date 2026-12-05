@@ -164,3 +164,23 @@ A direct Unity Asset Store search found the following relevant listings. Prices 
 4. Treat Altos and other raymarched/volumetric solutions as lower priority until measured on the target GPU.
 
 These are Unity catalog-level findings only. None of these Unity packages has been imported or benchmarked in DBOFF/Godot. The package contents, license terms for extracted/reused content, and Godot conversion effort remain to be verified.
+
+## 10. Expanded official Unity listing description (2026-12-05)
+
+The Unity Asset Store listing has a full public description, not just catalog metadata. Verified details:
+- The publisher describes it as **over 650 assets**, with two large demo maps (forest and desert) plus an overview map, spanning forest, snow and desert environments.
+- The creator explicitly advertises a **free demo** so buyers can inspect appearance and runtime performance before purchase.
+- Performance claims: low-poly assets, custom LOD meshes on every tree, up to four LODs on some trees, and frequent LOD materials; the listing says settings can be tuned using the documentation. These are publisher claims, not an independent benchmark.
+- Appearance settings can be adjusted for different looks, color palettes and styles.
+- Sky and water: hand-painted-cloud stylized sky sphere; efficient stylized water material with fake caustics.
+- Listed content includes oak/birch/bamboo/fir/pine/maple/knotwood/China pine/palm/desert palm/windswept/banana/yucca trees; cacti; grasses, flowers, ferns, bushes, lily pads, coastal ivy; multiple rock families, cliffs and background mountains; plus waterfalls, sandfalls, shells and starfish.
+- Technical listing: 646 meshes; approximately 5,000 polygons on trees and up to 26,000 maximum; custom LODs (up to 4 on some trees); 677 prefabs; 213 textures; textures up to 4K except sky up to 8K; 15 shaders; 212 materials/variants. Rocks use world-aligned mapping; trees have UV mapping.
+- Compatibility: Unity 2022.3.58f1, URP required; Built-in and HDRP are marked incompatible. The publisher additionally reports testing with Unity 6.3 LTS.
+- Package size 1,021.7 MB; version 1.0; latest release shown as 2025-11-06.
+- The creator's announcement video specifically warns not to mix Unreal and Unity media/documentation because the engines support different features.
+
+Official listing: https://assetstore.unity.com/packages/3d/environments/stylized-nature-environment-mega-pack-326646
+Official alternate Unity Marketplace page: https://marketplace.unity.com/packages/3d/environments/stylized-nature-environment-mega-pack-326646
+Creator announcement: https://www.youtube.com/watch?v=IctATZCuI_c
+
+**DBOFF interpretation:** the public description is sufficient to confirm a large, optimized stylized environment content pack with a hand-painted-cloud sky sphere and water material. It does not describe a full dynamic weather controller. The listing links a free demo and documentation; those should be inspected before buying. No actual Unity package or documentation archive has yet been supplied for a source-level migration audit.
