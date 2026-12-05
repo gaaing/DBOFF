@@ -207,3 +207,43 @@ For the user's purchased Unity 1.0 URP edition, distinguish environmental conten
 - This distinction is based on the public Unity 1.0 listing; the downloaded package may contain additional undocumented behavior, which must be checked in its actual files and documentation.
 
 Official Unity listing: https://marketplace.unity.com/packages/3d/environments/stylized-nature-environment-mega-pack-326646
+
+
+## 13. Godot port difficulty estimate (2026-12-05)
+
+The UE5 Stylized Dynamic Sky & Weather system should be treated as a **medium-to-high difficulty native recreation**, not a direct engine/plugin conversion. Its visual scope is achievable in Godot 4.7.2, but UE-specific runtime logic and rendering graphs must be translated or redesigned.
+
+Indicative subsystem estimates (engineering judgment before source inspection; not measured implementation effort):
+- Sun, moon, stars and basic sky presentation: low.
+- Sky gradients, atmospheric/fog color response: medium.
+- Layered stylized 2D clouds, scrolling, coverage and evolution: medium-to-high.
+- Day/night clock and curve-driven interpolation: medium.
+- Weather presets and state transitions: medium.
+- Cloud lighting response and fake cloud shadows: high.
+- Rain, wind, lightning, particles and ambience audio: medium.
+- UE-specific post-processing/material functions: high where visual parity is required.
+
+The main migration cost is not static content. It is reconstructing UE Material/Material Function graphs as Godot shaders, Blueprint event/state logic as GDScript or Resources, and Niagara effects as Godot particles/shaders/animation. UE Curve values may be transcribed into Godot Curve/Gradient resources or equivalent data, but behavior and interpolation must be verified.
+
+Recommended DBOFF strategy:
+1. Extract and audit reusable source textures, meshes, audio and curve/preset data, subject to the asset license.
+2. Rebuild a minimum viable Godot sky: sky gradient, sun/moon, two or more inexpensive cloud layers, and time-of-day interpolation.
+3. Add weather presets (clear, overcast, rain, thunderstorm) and smooth parameter blending.
+4. Add cloud lighting/fake shadows, lightning and audio only after the baseline is stable.
+5. Keep weather client-side and region-preset-driven; do not port UE multiplayer replication for the initial DBOFF implementation.
+6. Prefer layered 2D clouds and Godot-native Environment/Sky features over volumetric ray marching, in line with DBOFF's RTX 3050 Laptop and lower-end hardware targets.
+
+This is a planning estimate, not a source-level port estimate. Exact effort, shader fidelity, asset extraction and performance cannot be judged until the actual UE5 project, documentation, Blueprint graphs, material graphs and curves are inspected.
+
+### Missing source files for a reliable estimate
+
+Still required:
+- Complete downloaded UE5 Stylized Dynamic Sky & Weather project/content folder.
+- Its matching documentation and changelog/version information.
+- Blueprint graphs for the main sky/time/weather controllers.
+- Material and Material Function graphs for sky, clouds, cloud shadows and atmospheric effects.
+- Curve assets and weather/time presets.
+- Niagara systems or other effect assets used for rain, wind, lightning and ambient effects.
+- Current DBOFF sky/environment scripts and shaders, project.godot rendering settings, plus a runtime capture/performance baseline.
+
+Without these, this section remains an architectural estimate rather than a verified conversion plan.
