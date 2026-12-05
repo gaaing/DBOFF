@@ -137,3 +137,30 @@ Evidence checked:
 - Creator's Fab seller catalog: https://www.fab.com/sellers/So%20Stylized
 
 This is a catalog-level verification only; package contents should still be checked in the actual downloaded Unity package before making an acquisition or migration decision.
+
+## 9. Unity Asset Store search results (2026-12-05)
+
+A direct Unity Asset Store search found the following relevant listings. Prices below are the page prices observed during this check and may change by region, sale or tax.
+
+### Same creator: So Stylized
+- **Stylized Nature & Environment MEGA PACK (Unity)**: https://assetstore.unity.com/packages/3d/environments/stylized-nature-environment-mega-pack-326646
+- Current listing showed USD 34.50 sale price (regular USD 69), 1,021.7 MB, 646 meshes, 677 prefabs, 213 textures, 15 shaders and 212 material variants. It includes a stylized sky sphere, stylized water, waterfalls, sandfalls, background mountains, trees, rocks and extensive foliage/biome props. Unity 2022.3.58f1; URP compatible, Built-in/HDRP not compatible.
+- **Correction/clarification:** this Unity Mega Pack does include a stylized sky sphere and stylized water. However, the listing does not establish that it includes the full Dynamic Sky & Weather feature set from the Unreal product (time-of-day/weather state machine, multi-layer cloud evolution, weather transitions, lightning/audio, etc.). Treat it as environment art plus sky/water visuals, not as a verified Unity port of the full UE weather system.
+
+### Unity weather/sky alternatives
+- **COZY: Stylized Weather 3**: https://assetstore.unity.com/packages/vfx/shaders/cozy-stylized-weather-3-271742
+  - Observed USD 25 sale price (regular USD 50), 363.5 MB, version 3.6.23, released 2026-09-04. Listing states Built-in, URP and HDRP compatibility (Unity 2022.3.62f1). It is explicitly stylized and has a broad ecosystem of extensions/integrations. This is the strongest initial candidate to inspect for stylized weather controls, but it is not the same creator/product as So Stylized's UE system.
+- **Easy Weather | Volumetric Clouds, Weather & Day Cycle**: https://assetstore.unity.com/packages/tools/particles-effects/easy-weather-volumetric-clouds-weather-day-cycle-344706
+  - Observed USD 69.99, 300.4 MB, version 1.0, released 2026-10-06. Unity 6.3.17f1 URP only (Built-in/HDRP not compatible). Listing describes day/night, layered 2D and generated 3D clouds, fog, rain/snow/storm presets, scheduling, audio and events. Newly released with insufficient ratings at time checked; evaluate maturity cautiously.
+- **Altos - Volumetric Clouds, Skybox, and Weather for Unity URP**: https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/altos-volumetric-clouds-skybox-and-weather-for-unity-urp-221227
+  - Observed USD 45, version 7.18.0, released 2026-08-17; Unity 2021.3, URP. Describes animated clouds, weather simulation and dynamic skybox. Its volumetric emphasis may be less aligned with DBOFF's preference for inexpensive, painterly multi-layer clouds.
+- **Procedural Stylized Sky**: https://assetstore.unity.com/packages/vfx/shaders/procedural-stylized-sky-304416
+  - Observed USD 14, Built-in/URP/SRP/Unity 6 compatibility; stylized customizable skybox shader, cloud parameters and a small day/night adjustment script. Listing says update 1.1 added a weather system. More limited in scope than a full environment/weather controller.
+
+### DBOFF evaluation order
+1. Inspect So Stylized's Unity Mega Pack first for reusable static meshes, textures, sky sphere and water art. Its listing confirms a substantial content library, but actual Unity package files are still needed to verify exportability and texture/material quality.
+2. Inspect COZY 3 for the closest readily available stylized weather authoring workflow; do not assume its shaders or scripts can be ported directly to Godot.
+3. Compare Easy Weather only if its layered 2D cloud mode can be used without enabling costly volumetric clouds; verify performance and maturity in a demo project.
+4. Treat Altos and other raymarched/volumetric solutions as lower priority until measured on the target GPU.
+
+These are Unity catalog-level findings only. None of these Unity packages has been imported or benchmarked in DBOFF/Godot. The package contents, license terms for extracted/reused content, and Godot conversion effort remain to be verified.
