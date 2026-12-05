@@ -184,3 +184,15 @@ Official alternate Unity Marketplace page: https://marketplace.unity.com/package
 Creator announcement: https://www.youtube.com/watch?v=IctATZCuI_c
 
 **DBOFF interpretation:** the public description is sufficient to confirm a large, optimized stylized environment content pack with a hand-painted-cloud sky sphere and water material. It does not describe a full dynamic weather controller. The listing links a free demo and documentation; those should be inspected before buying. No actual Unity package or documentation archive has yet been supplied for a source-level migration audit.
+
+
+## 11. User-owned Unity package confirmation (2026-12-05)
+
+The user confirmed that the purchased product is **Stylized Nature & Environment MEGA PACK (Unity), version 1.0, URP edition**. Treat this as the actual package under investigation for the Godot migration assessment. Do not substitute the creator's Unreal Engine edition or infer Unity package behavior from UE Blueprints/materials.
+
+Current evidence remains catalog-level. To perform a source-level audit, the following user-provided files are still needed:
+- The downloaded Unity Asset Store package or its extracted complete folder for version 1.0 URP.
+- The package's included documentation and any demo project/files.
+- If available, screenshots or captures of the demo scenes running in Unity URP.
+
+Until those are supplied and inspected, the listed counts and feature descriptions remain publisher/catalog claims; actual prefab dependencies, shader graphs, texture formats, LOD setup, sky sphere behavior, water implementation and exportability to Godot remain unverified.
