@@ -120,3 +120,20 @@ Until these are inspected, no claim is made about direct asset extraction, exact
 ## 7. Current conclusion
 
 The creator's Stylized MEGA PACK is the most coherent matching art collection found: three Nature volumes, Dynamic Sky & Weather, and Stylized Water. For DBOFF, prioritize auditing Nature meshes/textures and sky/cloud source textures, then rebuild the UE-specific systems in Godot. The Mega Pack is a coherent acquisition candidate, not an automatic technical port. Start with environment meshes/materials and clear/overcast cloud rendering; add water, rain/thunder/audio and interactive foliage after the baseline is stable.
+
+## 8. Unity edition cross-check (2026-12-05)
+
+A separate Unity Asset Store listing by the same creator exists:
+- **Stylized Nature & Environment MEGA PACK (Unity)**: https://assetstore.unity.com/packages/3d/environments/stylized-nature-environment-mega-pack-326646
+- Official listing metadata identifies Unity 2022.3.58f1 and URP compatibility; Built-in and HDRP are listed as incompatible. The listing is a Unity environment/nature pack, not evidence that the Dynamic Sky & Weather system has a Unity port.
+- The creator's public site and promotional video announce the Nature/Environment assets for Unity. The creator's Fab seller catalog separately lists the Unreal Stylized MEGA PACK and the original Dynamic Sky & Weather product; no Unity listing for that sky/weather system was found in this check.
+
+**Important distinction:** So Stylized's nature/environment assets have a Unity edition, but the specific Stylized Dynamic Sky & Weather system previously assessed here is still only verified as an Unreal Engine product. Do not assume the Unity Nature MEGA PACK includes the sky/weather system or that its Unity materials and setup are equivalent to the Unreal bundle.
+
+Evidence checked:
+- Unity Asset Store listing: https://assetstore.unity.com/packages/3d/environments/stylized-nature-environment-mega-pack-326646
+- Creator's So Stylized site: https://sites.google.com/view/sostylized/home
+- Creator's Unity announcement: https://www.youtube.com/watch?v=IctATZCuI_c
+- Creator's Fab seller catalog: https://www.fab.com/sellers/So%20Stylized
+
+This is a catalog-level verification only; package contents should still be checked in the actual downloaded Unity package before making an acquisition or migration decision.
