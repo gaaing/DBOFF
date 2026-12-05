@@ -196,3 +196,14 @@ Current evidence remains catalog-level. To perform a source-level audit, the fol
 - If available, screenshots or captures of the demo scenes running in Unity URP.
 
 Until those are supplied and inspected, the listed counts and feature descriptions remain publisher/catalog claims; actual prefab dependencies, shader graphs, texture formats, LOD setup, sky sphere behavior, water implementation and exportability to Godot remain unverified.
+
+
+## 12. Clarification: Unity 1.0 URP sky/water versus dynamic weather (2026-12-05)
+
+For the user's purchased Unity 1.0 URP edition, distinguish environmental content from a weather simulation system:
+- Confirmed by the Unity listing: stylized sky sphere with hand-painted clouds; stylized water material with fake caustics; waterfalls; rainbows; snow-related environment assets/variants.
+- Not established by the Unity listing: a time-of-day controller, day/night cycle, dynamic cloud evolution, rain/snow precipitation simulation, weather presets/state machine, smooth weather transitions, thunder/lightning controller, or weather audio.
+- Therefore, describe the pack as containing **sky and water presentation assets**, not a verified dynamic weather system. Snow variants and rainbows are environmental assets and do not prove dynamic weather simulation.
+- This distinction is based on the public Unity 1.0 listing; the downloaded package may contain additional undocumented behavior, which must be checked in its actual files and documentation.
+
+Official Unity listing: https://marketplace.unity.com/packages/3d/environments/stylized-nature-environment-mega-pack-326646
